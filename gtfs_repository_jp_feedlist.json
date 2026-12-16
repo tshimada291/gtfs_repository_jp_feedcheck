@@ -10016,10 +10016,10 @@
       "alert_url": "https://bus-vision.jp/realtime/nanki_alrt_update_v2.bin",
       "update_interval": 0
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-04-01",
-    "latest_feed_end_date": "2027-03-18",
+    "latest_feed_end_date": "2027-03-19",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
@@ -10044,10 +10044,10 @@
       "alert_url": "https://bus-vision.jp/realtime/chusei_alrt_update_v2.bin",
       "update_interval": 0
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-10-07",
-    "latest_feed_end_date": "2027-03-18",
+    "latest_feed_end_date": "2027-03-19",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
@@ -10072,10 +10072,10 @@
       "alert_url": "https://bus-vision.jp/realtime/iga_alrt_update_v2.bin",
       "update_interval": 0
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-10-01",
-    "latest_feed_end_date": "2027-03-18",
+    "latest_feed_end_date": "2027-03-19",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
@@ -10100,10 +10100,10 @@
       "alert_url": "https://bus-vision.jp/realtime/shima_alrt_update_v2.bin",
       "update_interval": 0
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-12-14",
-    "latest_feed_end_date": "2027-03-18",
+    "latest_feed_end_date": "2027-03-19",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
@@ -10128,10 +10128,10 @@
       "alert_url": "https://bus-vision.jp/realtime/matsusaka_alrt_update_v2.bin",
       "update_interval": 0
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-10-01",
-    "latest_feed_end_date": "2027-03-18",
+    "latest_feed_end_date": "2027-03-19",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
@@ -10156,10 +10156,10 @@
       "alert_url": "https://bus-vision.jp/realtime/yokkaichi_alrt_update_v2.bin",
       "update_interval": 0
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-09-08",
-    "latest_feed_end_date": "2027-03-18",
+    "latest_feed_end_date": "2027-03-19",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
@@ -10184,10 +10184,10 @@
       "alert_url": "https://bus-vision.jp/realtime/kuwana_alrt_update_v2.bin",
       "update_interval": 0
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-12-14",
-    "latest_feed_end_date": "2027-03-18",
+    "latest_feed_end_date": "2027-03-19",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
@@ -10212,10 +10212,10 @@
       "alert_url": "https://bus-vision.jp/realtime/ise_alrt_update_v2.bin",
       "update_interval": 0
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-10-01",
-    "latest_feed_end_date": "2027-03-18",
+    "latest_feed_end_date": "2027-03-19",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
@@ -13488,8 +13488,8 @@
       "alert_url": "",
       "update_interval": 0
     },
-    "last_updated_at": "2026-10-05",
-    "last_published_at": "2026-10-05",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-10-14",
     "latest_feed_end_date": "2027-12-31",
     "feed_is_discontinued": false,
@@ -16680,10 +16680,10 @@
       "alert_url": "https://km.bus-vision.jp/realtime/kumabus_alrt_update.bin",
       "update_interval": 15
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-12-02",
-    "latest_feed_end_date": "2027-03-19",
+    "latest_feed_end_date": "2027-03-20",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
@@ -16736,8 +16736,8 @@
       "alert_url": "https://km.bus-vision.jp/realtime/toshibus_alrt_update.bin",
       "update_interval": 17
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-12-01",
     "latest_feed_end_date": "2027-04-15",
     "feed_is_discontinued": false,
@@ -16764,10 +16764,10 @@
       "alert_url": "https://km.bus-vision.jp/realtime/dentetsu_alrt_update.bin",
       "update_interval": 15
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-12-02",
-    "latest_feed_end_date": "2027-03-19",
+    "latest_feed_end_date": "2027-03-20",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
@@ -16820,10 +16820,10 @@
       "alert_url": "https://km.bus-vision.jp/realtime/sankobus_alrt_update.bin",
       "update_interval": 15
     },
-    "last_updated_at": "2026-12-16",
-    "last_published_at": "2026-12-16",
+    "last_updated_at": "2026-12-17",
+    "last_published_at": "2026-12-17",
     "latest_feed_start_date": "2026-12-04",
-    "latest_feed_end_date": "2027-03-19",
+    "latest_feed_end_date": "2027-03-20",
     "feed_is_discontinued": false,
     "feed_discontinued_date": ""
   },
